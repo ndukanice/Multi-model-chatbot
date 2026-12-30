@@ -1,4 +1,5 @@
-fastapi
-uvicorn[standard]
-httpx
-python-dotenv
+# Pinned so a new release cannot break the live app. Update on purpose, then test.
+fastapi==0.170.4
+uvicorn[standard]==0.58.0
+httpx==0.29.0
+python-dotenv==1.2.5
